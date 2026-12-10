@@ -25,6 +25,30 @@ export const authenticate = asyncHandler(async (req, _res, next) => {
   next();
 });
 
+export const optionalAuthenticate = asyncHandler(async (req, _res, next) => {
+  const authHeader = req.headers.authorization;
+  if (!authHeader || !authHeader.startsWith('Bearer ')) {
+    req.user = null;
+    return next();
+  }
+
+  const token = authHeader.slice(7).trim();
+  if (!token) {
+    req.user = null;
+    return next();
+  }
+
+  try {
+    const payload = jwt.verify(token, env.JWT_SECRET);
+    const user = await User.findById(payload.sub);
+    req.user = user || null;
+  } catch {
+    req.user = null;
+  }
+
+  return next();
+});
+
 export function authorize(...allowedRoles) {
   return (req, _res, next) => {
     if (!req.user) {

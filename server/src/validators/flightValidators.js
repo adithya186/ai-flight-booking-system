@@ -27,9 +27,9 @@ export const searchFlightsQuerySchema = z
       .enum(['ECONOMY', 'PREMIUM_ECONOMY', 'BUSINESS', 'FIRST'])
       .optional(),
     nonStop: z
-      .enum(['true', 'false'])
+      .union([z.boolean(), z.enum(['true', 'false'])])
       .optional()
-      .transform((v) => (v === undefined ? undefined : v === 'true')),
+      .transform((v) => (typeof v === 'boolean' ? v : v === undefined ? undefined : v === 'true')),
     max: z.coerce.number().int().min(1).max(50).default(20),
     currencyCode: z
       .string()
