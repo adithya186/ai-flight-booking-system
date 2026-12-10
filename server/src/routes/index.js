@@ -3,6 +3,7 @@ import authRoutes from './authRoutes.js';
 import flightRoutes from './flightRoutes.js';
 import aiRoutes from './aiRoutes.js';
 import bookingRoutes from './bookingRoutes.js';
+import adminRoutes from './adminRoutes.js';
 
 const router = Router();
 
@@ -20,5 +21,6 @@ router.use('/auth', authRoutes);
 router.use('/flights', flightRoutes);
 router.use('/ai', aiRoutes);
 router.use('/bookings', bookingRoutes);
+router.use('/admin', adminRoutes);
 
 export default router;
