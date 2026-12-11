@@ -57,7 +57,7 @@ export function SearchPage() {
         <div className="container">
           <h1>Find Smarter Flights — Ranked by Multi-Factor AI</h1>
           <p>
-            Search live flights and let our deterministic 8-factor scoring engine + Gemini AI
+            Search live flights and let our deterministic 8-factor scoring engine + Agentic AI
             highlight the Top 2 overall journeys tailored to your priorities, not just the cheapest
             compromise.
           </p>
