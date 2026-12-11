@@ -309,7 +309,7 @@ export function AdminDashboardPage() {
                 <th>Prompt</th>
                 <th>Top Scores</th>
                 <th>Source</th>
-                <th>Gemini</th>
+                <th>Agentic</th>
               </tr>
             </thead>
             <tbody>
