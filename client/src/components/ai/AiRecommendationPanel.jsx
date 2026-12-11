@@ -32,7 +32,7 @@ export function AiRecommendationPanel({ data, onSelectFlight }) {
         </div>
         <span className="badge badge-slate">
           Explanations:{' '}
-          {aiStatus?.explanationGenerator === 'gemini' ? 'Gemini AI' : 'Deterministic Engine'}
+          {aiStatus?.explanationGenerator === 'gemini' ? 'Agentic AI' : 'Deterministic Engine'}
         </span>
       </div>
 
