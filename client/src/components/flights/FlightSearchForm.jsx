@@ -141,7 +141,7 @@ export function FlightSearchForm({ onSearch, loading, initialValues }) {
         <div className="field">
           <label htmlFor="ai-prompt-input" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
             <Sparkles size={14} color="var(--primary)" />
-            AI Travel Preferences (Optional — Gemini translates this into ranking weights)
+            AI Travel Preferences (Optional)
           </label>
           <input
             id="ai-prompt-input"
